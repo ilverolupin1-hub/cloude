@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family: 'Manrope', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #1C1C1A;
+    background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(124,58,237,0.22), transparent 65%),
+        radial-gradient(ellipse 80% 60% at 50% 100%, rgba(232,121,249,0.12), transparent 65%),
+        linear-gradient(180deg, #07020f 0%, #0d0418 50%, #0a0314 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+@layer base {
+    :root {
+        --background: 270 85% 95%;
+        --foreground: 60 6% 11%;
+        --card: 0 0% 100%;
+        --card-foreground: 60 6% 11%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 60 6% 11%;
+        --primary: 262 83% 58%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 263 50% 22%;
+        --secondary-foreground: 0 0% 100%;
+        --muted: 270 50% 92%;
+        --muted-foreground: 60 1% 36%;
+        --accent: 270 70% 90%;
+        --accent-foreground: 60 6% 11%;
+        --destructive: 359 53% 35%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 270 40% 82%;
+        --input: 270 40% 82%;
+        --ring: 262 83% 58%;
+        --radius: 1rem;
+    }
+}
+
+@layer base {
+    * { @apply border-border; }
+    body { @apply text-foreground; }
+    h1, h2, h3, h4, h5 { letter-spacing: -0.01em; }
+}
+
+::selection { background-color: #7c3aed; color: #fff; }
+
+.font-display {
+    font-family: 'Lilita One', 'Cooper Black', 'Arial Black', system-ui, sans-serif;
+    letter-spacing: 0.02em;
+}
+
+.font-serif-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.02em;
+}
+
+/* Black GLOSSY text effect for the hero title — replaces the pink 3D */
+.text-3d-black {
+    color: transparent;
+    background: linear-gradient(180deg, #6a6a6d 0%, #2a2a2c 35%, #0a0a0b 55%, #1c1c1e 85%, #3a3a3c 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow:
+        0 1px 0 rgba(255,255,255,0.35),
+        0 2px 0 rgba(0,0,0,0.5),
+        0 3px 0 rgba(0,0,0,0.6),
+        0 4px 0 rgba(0,0,0,0.7),
+        0 5px 0 rgba(0,0,0,0.75),
+        0 6px 12px rgba(0,0,0,0.45),
+        0 12px 32px rgba(0,0,0,0.3);
+    filter: drop-shadow(0 1px 0 rgba(255,255,255,0.45));
+}
+
+/* Cloud / sky decorations on top of the blue */
+.sky-bg {
+    background-image:
+        radial-gradient(ellipse 120% 80% at 50% 0%, rgba(255,255,255,0.5), transparent 55%),
+        radial-gradient(circle at 15% 30%, rgba(255,255,255,0.55) 0%, transparent 8%),
+        radial-gradient(circle at 75% 18%, rgba(255,255,255,0.4) 0%, transparent 6%),
+        radial-gradient(circle at 90% 60%, rgba(255,255,255,0.35) 0%, transparent 7%),
+        radial-gradient(circle at 8% 75%, rgba(255,255,255,0.35) 0%, transparent 6%);
+}
+
+/* Animated halo around the avatar video */
+@keyframes halo-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.avatar-halo {
+    background: conic-gradient(from 0deg, #ffffff, #ddd6fe, #ffffff, #7c3aed, #ffffff);
+    animation: halo-spin 6s linear infinite;
+}
+
+[data-debug-wrapper="true"] { display: contents !important; }
+
+/* Marquee animation for the "100% reship" banner */
+@keyframes marquee {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+    animation: marquee 28s linear infinite;
+    will-change: transform;
+}
+
+/* Glitter chrome background — uses same purple palette as the menu page */
+.glitter-bg {
+    background:
+        radial-gradient(ellipse 60% 50% at 30% 18%, rgba(255,255,255,0.20), transparent 60%),
+        radial-gradient(ellipse 85% 60% at 80% 80%, rgba(232,121,249,0.45), transparent 65%),
+        radial-gradient(ellipse 70% 50% at 20% 70%, rgba(167,139,250,0.55), transparent 65%),
+        linear-gradient(180deg, #f3e8ff 0%, #ddd6fe 20%, #a78bfa 50%, #7c3aed 78%, #4c1d95 100%);
+    background-attachment: fixed;
+}
+.glitter-bg::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(circle at 12% 18%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 67% 8%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 88% 33%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 25% 52%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 75% 65%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 45% 85%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 92% 92%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 8% 75%, rgba(255,255,255,0.85) 0, transparent 1px),
+        radial-gradient(circle at 55% 40%, rgba(232,121,249,0.7) 0, transparent 1.5px),
+        radial-gradient(circle at 32% 88%, rgba(167,139,250,0.7) 0, transparent 1.5px);
+    background-size: 220px 220px, 180px 180px, 240px 240px, 200px 200px, 260px 260px, 190px 190px, 230px 230px, 210px 210px, 300px 300px, 280px 280px;
+    opacity: 0.75;
+    mix-blend-mode: screen;
+}
+
+/* Conic gradient utility used in SplashHome avatar ring */
+.bg-gradient-conic { background: conic-gradient(var(--tw-gradient-stops)); }
+
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+    animation: spin-slow 9s linear infinite;
+}

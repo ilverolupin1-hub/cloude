@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#7c3aed" />
+        <meta name="description" content="il vero pinko — menu artigianale italiano, decentralizzato su IPFS. Catalogo sempre aggiornato via Telegram." />
+
+        <!-- PWA manifest + iOS standalone support -->
+        <link rel="manifest" href="manifest.json" />
+        <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+        <meta name="apple-mobile-web-app-title" content="Pinko" />
+
+        <meta property="og:title" content="il vero pinko · IPFS Menu" />
+        <meta property="og:description" content="Autenticità italiana, decentralizzata. Menu artigianale conservato su IPFS." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://ilveropinko.eth.limo" />
+        <link rel="canonical" href="https://ilveropinko.eth.limo" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="preconnect" href="https://dweb.link" crossorigin />
+        <link rel="preconnect" href="https://ipfs.io" crossorigin />
+        <link rel="preconnect" href="https://gateway.pinata.cloud" crossorigin />
+        <link rel="dns-prefetch" href="https://gateway.pinata.cloud" />
+
+        <!-- Preload brand logo to avoid initial flash -->
+        <link
+            rel="preload"
+            as="image"
+            href="https://gateway.pinata.cloud/ipfs/bafkreifec5caqgaskmdnbkkcbuscnrodmqqbnq34rw22cxfw3fkl67wiru"
+            fetchpriority="high"
+        />
+        <title>il vero pinko · IPFS Menu</title>
+    </head>
+    <body>
+        <noscript>Devi abilitare JavaScript per usare questa app.</noscript>
+        <div id="root"></div>
+    </body>
+</html>

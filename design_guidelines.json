@@ -1,0 +1,123 @@
+{
+  "theme": "light",
+  "archetype": "Organic & Earthy",
+  "typography": {
+    "headings": {
+      "family": "Cormorant Garamond",
+      "weights": ["400", "600", "700"],
+      "usage": "Use tight tracking (tracking-tight) for large headings. Use for Hero H1, Category Titles, Product Titles."
+    },
+    "body": {
+      "family": "Manrope",
+      "weights": ["400", "500", "600"],
+      "usage": "Use for all body text, UI labels, descriptions, and buttons."
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "usage": "Use for price tags, weights (G, PZ, Kg), and IPFS hashes/technical details if shown."
+    }
+  },
+  "colors": {
+    "background": "#F9F6F0",
+    "foreground": "#1C1C1A",
+    "primary": "#C85A32",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#2C402B",
+    "secondary_foreground": "#FFFFFF",
+    "card": "#FFFFFF",
+    "card_foreground": "#1C1C1A",
+    "border": "#E5DDCB",
+    "muted": "#EBE4D5",
+    "muted_foreground": "#5C5C59",
+    "accent": "#EBE4D5",
+    "accent_foreground": "#1C1C1A",
+    "destructive": "#8A2A2B",
+    "destructive_foreground": "#FFFFFF"
+  },
+  "layout": {
+    "spacing_system": "Generous spacing. Use p-8 or p-12 for section paddings. Use gap-6 or gap-8 for grids.",
+    "border_radius": "rounded-sm (2px to 4px) for cards to keep an artisan, tactile feel. Avoid heavily rounded UI.",
+    "shadows": "Minimal. Use sharp 1px borders instead of drop shadows for cards. On hover, use subtle shadow-sm or -translate-y-1."
+  },
+  "components": {
+    "header": {
+      "style": "Glassmorphism: backdrop-blur-xl bg-[#F9F6F0]/80 with border-b border-[#E5DDCB]. z-50 fixed at top.",
+      "content": "Logo/Brand text (Cormorant Garamond), Navigation Links, Cart trigger (with badge), Telegram CTA button."
+    },
+    "hero": {
+      "style": "Full width or large bento grid. Warm, emotional presentation.",
+      "layout": "Left side: large typography 'Autenticità Italiana, Decentralizzata'. Right side: large bleeding image of artisan food. Add a subtle 'IPFS Ready' badge."
+    },
+    "product_catalog": {
+      "categories": "Horizontal scrollable list or pills. Clean typography.",
+      "grid": "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8.",
+      "product_card": {
+        "container": "border border-[#E5DDCB] bg-white rounded-sm overflow-hidden flex flex-col group",
+        "image": "aspect-square object-cover w-full group-hover:scale-105 transition-transform duration-500",
+        "media_actions": "Absolute positioned over image on hover, or clear small icon buttons below image (Camera/Play icon) to trigger modals.",
+        "content": "p-4 flex flex-col gap-2",
+        "unit_badge": "text-xs tracking-wider uppercase text-[#5C5C59] font-mono",
+        "title": "font-serif text-xl font-semibold",
+        "price": "text-lg font-mono font-medium text-[#C85A32]",
+        "add_to_cart": "w-full mt-auto bg-transparent border border-[#2C402B] text-[#2C402B] hover:bg-[#2C402B] hover:text-white transition-colors py-2 rounded-sm"
+      }
+    },
+    "media_modals": {
+      "style": "Shadcn Dialog. Dark backdrop. Clean, frameless media presentation for photos and videos."
+    },
+    "cart_drawer": {
+      "style": "Shadcn Sheet. Slides from right. bg-[#F9F6F0].",
+      "content": "List of selected items, quantity controls, total sum. Checkout button 'Procedi al Checkout'."
+    },
+    "checkout_form": {
+      "style": "Clean, structured form using Shadcn Form/Input/Select components. 1px borders.",
+      "fields": ["Nome", "Telefono", "Indirizzo", "Metodo di Spedizione (UPS, BRT, SDA)", "Note"],
+      "submit": "Button with Telegram icon: 'Invia Ordine su Telegram'. Primary color (#C85A32)."
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.pexels.com/photos/36644114/pexels-photo-36644114.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Cozy Italian grocery window displaying wine, cheese, and cured meats. Use as hero image or split-screen visual."
+      },
+      {
+        "category": "product_placeholder_1",
+        "url": "https://images.unsplash.com/photo-1573419143748-828da09ca074?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxhcnRpc2FuJTIwaXRhbGlhbiUyMGZvb2QlMjBjaGVlc2UlMjBwcm9zY2l1dHRvfGVufDB8fHx8MTc3OTI2ODI5N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Tray of artisanal meats."
+      },
+      {
+        "category": "product_placeholder_2",
+        "url": "https://images.pexels.com/photos/29068725/pexels-photo-29068725.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Close-up view of a gourmet cheese and prosciutto platter on rustic wooden board."
+      },
+      {
+        "category": "product_placeholder_3",
+        "url": "https://images.unsplash.com/photo-1629718298968-ce68d53e2af1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwyfHxhcnRpc2FuJTIwaXRhbGlhbiUyMGZvb2QlMjBjaGVlc2UlMjBwcm9zY2l1dHRvfGVufDB8fHx8MTc3OTI2ODI5N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Sliced meat on brown wooden chopping board."
+      },
+      {
+        "category": "landscape_accent",
+        "url": "https://images.pexels.com/photos/15428036/pexels-photo-15428036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Sunlit Italian landscape featuring lush greenery. Use for banners or about section."
+      }
+    ]
+  },
+  "interactions_and_motion": {
+    "hover_states": "Images slightly scale up. Buttons invert colors. Links get a 1px underline.",
+    "page_transitions": "Fade in on load. Staggered entrance for product grid items (framer-motion).",
+    "cart_badge": "Should pulse gently when an item is added to cart."
+  },
+  "accessibility_and_testing": {
+    "testing": "Ensure all interactive elements (buttons, inputs, tabs, cart triggers) have 'data-testid' attributes in kebab-case."
+  },
+  "instructions_to_main_agent": [
+    "Build the UI focusing on a premium, artisan Italian deli feel. Avoid 'tech-bro' or neon aesthetics.",
+    "Ensure the hero section highlights the concept: a decentralized menu on IPFS.",
+    "Use Shadcn Sheet for the cart drawer and Shadcn Dialog for image/video modals and checkout.",
+    "Checkout form should not process payments; it should format the cart and form data into a string and open a Telegram t.me link pre-filled with the order text.",
+    "Use Phosphor icons or Lucide icons for UI elements (cart, telegram, play video, view photo).",
+    "Ensure strict adherence to the colors and typography defined. Do not use generic fonts like Inter for headings."
+  ]
+}
