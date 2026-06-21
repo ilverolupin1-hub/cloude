@@ -1,0 +1,9 @@
+python-telegram-bot[webhooks]>=21.0
+python-dotenv>=1.0
+requests>=2.31
+# ETH / IPFS
+web3>=6.15
+eth-ens-namehash>=2.0
+base58>=2.1
+# Contract compilation (optional)
+py-solc-x>=2.0

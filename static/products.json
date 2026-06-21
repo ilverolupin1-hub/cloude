@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "last_updated": "2026-06-21T00:00:00Z",
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Prodotto Esempio",
+      "description": "Questo è un prodotto di esempio. Aggiornalo tramite il bot Telegram.",
+      "price": 29.99,
+      "currency": "EUR",
+      "category": "Digitale",
+      "emoji": "🚀",
+      "image": "",
+      "url": "",
+      "active": true
+    }
+  ]
+}
